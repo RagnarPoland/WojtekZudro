@@ -1,0 +1,31 @@
+---
+import SiteLayout from "../layouts/SiteLayout.astro";
+import { getPrivacyPolicy, type Locale } from "../i18n";
+import { SITE_NAME } from "../lib/site";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const doc = getPrivacyPolicy(locale);
+---
+
+<SiteLayout locale={locale} title={`${doc.title} — ${SITE_NAME}`} description={doc.metaDescription}>
+  <section class="simple-page legal-page">
+    <p class="magazine-kicker gold-text">{doc.kicker}</p>
+    <h1 class="simple-page-title">{doc.title}</h1>
+    <p class="legal-page-updated">{doc.updatedLabel}</p>
+
+    {
+      doc.sections.map((section) => (
+        <section class="legal-section">
+          <h2 class="legal-section-title">{section.title}</h2>
+          {section.paragraphs.map((paragraph) => (
+            <p class="simple-page-text legal-paragraph">{paragraph}</p>
+          ))}
+        </section>
+      ))
+    }
+  </section>
+</SiteLayout>

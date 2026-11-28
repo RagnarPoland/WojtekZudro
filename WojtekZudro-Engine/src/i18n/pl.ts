@@ -33,7 +33,7 @@ export const plContent: SiteStrings = {
   labels: {
     contactKicker: "Kontakt",
     contactLead:
-      "Opowiedz, w jakiej sprawie potrzebujesz pomocy — mieszkanie, praca, świadczenia, kredyt, tłumaczenie albo urząd. Oddzwonię lub odpiszę, żeby ustalić zakres.",
+      "Opowiedz, w jakiej sprawie potrzebujesz pomocy — mieszkanie, praca, świadczenia, kredyt, tłumaczenie albo urząd. Oddzwonię lub odpiszę, żeby przedstawić indywidualną ofertę.",
     phone: "Telefon:",
     email: "E-mail:",
     office: "Adres biura:",

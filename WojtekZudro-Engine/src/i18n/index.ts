@@ -37,6 +37,9 @@ export function getServiceBySlug(slug: string, locale: Locale): ServiceItem | un
   return getContent(locale).SITE_SERVICES.find((service) => service.slug === slug);
 }
 
+export { getPrivacyPolicy } from "./privacy";
+export type { PrivacyDocument, PrivacySection } from "./privacy";
+
 export function getServiceDetails(slug: string, locale: Locale): ServiceDetailItem[] {
   if (locale === "en") {
     const details = EN_SERVICE_DETAILS[slug as keyof typeof EN_SERVICE_DETAILS];

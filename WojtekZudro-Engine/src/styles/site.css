@@ -1673,12 +1673,52 @@
   line-height: 1.65;
 }
 
+.site-footer-legal {
+  margin: 1.1rem 0 0;
+}
+
+.site-footer-legal-link {
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.site-footer-legal-link:hover {
+  text-decoration: underline;
+}
+
 .site-footer-copy {
   margin: 0.85rem 0 0;
   font-family: var(--serif);
   font-style: italic;
   letter-spacing: 0.08em;
   color: var(--gold-b);
+}
+
+.legal-page {
+  max-width: 720px;
+}
+
+.legal-page-updated {
+  margin: 0 0 1.75rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.legal-section {
+  margin-top: 1.75rem;
+}
+
+.legal-section-title {
+  margin: 0 0 0.65rem;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--gold-b);
+}
+
+.legal-paragraph + .legal-paragraph {
+  margin-top: 0.65rem;
 }
 
 .home-final-title {

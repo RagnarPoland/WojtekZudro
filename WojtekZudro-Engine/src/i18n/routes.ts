@@ -9,7 +9,7 @@ function withBase(path = "/") {
 
 const LOCALIZED_SEGMENTS: Record<
   Locale,
-  { home: string; about: string; contact: string; pricing: string; services: string }
+  { home: string; about: string; contact: string; pricing: string; services: string; privacy: string }
 > = {
   pl: {
     home: "/",
@@ -17,6 +17,7 @@ const LOCALIZED_SEGMENTS: Record<
     contact: "/kontakt/",
     pricing: "/cennik/",
     services: "/uslugi/",
+    privacy: "/polityka-prywatnosci/",
   },
   en: {
     home: "/en/",
@@ -24,6 +25,7 @@ const LOCALIZED_SEGMENTS: Record<
     contact: "/en/contact/",
     pricing: "/en/pricing/",
     services: "/en/services/",
+    privacy: "/en/privacy/",
   },
   de: {
     home: "/de/",
@@ -31,6 +33,7 @@ const LOCALIZED_SEGMENTS: Record<
     contact: "/de/kontakt/",
     pricing: "/de/preise/",
     services: "/de/leistungen/",
+    privacy: "/de/datenschutz/",
   },
   nl: {
     home: "/nl/",
@@ -38,6 +41,7 @@ const LOCALIZED_SEGMENTS: Record<
     contact: "/nl/contact/",
     pricing: "/nl/tarieven/",
     services: "/nl/diensten/",
+    privacy: "/nl/privacy/",
   },
 };
 
@@ -64,7 +68,7 @@ function stripBase(pathname: string): string {
 
 export function localePath(
   locale: Locale,
-  path: "home" | "about" | "contact" | "pricing" | "services" | "service",
+  path: "home" | "about" | "contact" | "pricing" | "services" | "service" | "privacy",
 ): string {
   const seg = LOCALIZED_SEGMENTS[locale];
   const key = path === "service" ? "services" : path;
@@ -82,6 +86,12 @@ const PAGE_ROUTE_PAIRS: { pl: string; en: string; de: string; nl: string }[] = [
   { pl: "/kontakt/", en: "/en/contact/", de: "/de/kontakt/", nl: "/nl/contact/" },
   { pl: "/cennik/", en: "/en/pricing/", de: "/de/preise/", nl: "/nl/tarieven/" },
   { pl: "/uslugi/", en: "/en/services/", de: "/de/leistungen/", nl: "/nl/diensten/" },
+  {
+    pl: "/polityka-prywatnosci/",
+    en: "/en/privacy/",
+    de: "/de/datenschutz/",
+    nl: "/nl/privacy/",
+  },
 ];
 
 function pathsMatch(a: string, b: string): boolean {
@@ -123,6 +133,7 @@ export function pathWithoutLocale(pathname: string): string {
     if (rest === "/contact/") return "/kontakt/";
     if (rest === "/pricing/") return "/cennik/";
     if (rest === "/services/") return "/uslugi/";
+    if (rest === "/privacy/") return "/polityka-prywatnosci/";
     return rest || "/";
   }
 
@@ -133,6 +144,7 @@ export function pathWithoutLocale(pathname: string): string {
     if (rest === "/kontakt/") return "/kontakt/";
     if (rest === "/preise/") return "/cennik/";
     if (rest === "/leistungen/") return "/uslugi/";
+    if (rest === "/datenschutz/") return "/polityka-prywatnosci/";
     return rest || "/";
   }
 
@@ -143,6 +155,7 @@ export function pathWithoutLocale(pathname: string): string {
     if (rest === "/contact/") return "/kontakt/";
     if (rest === "/tarieven/") return "/cennik/";
     if (rest === "/diensten/") return "/uslugi/";
+    if (rest === "/privacy/") return "/polityka-prywatnosci/";
     return rest || "/";
   }
 

@@ -30,7 +30,7 @@ export const SITE_CONTACT = {
 export const SITE_CTA = {
   footerLead: "Potrzebujesz pomocy w swojej sprawie?",
   footerText:
-    "Opowiedz o mieszkaniu, pracy, świadczeniach, kredycie, tłumaczeniu albo urzędzie — odpowiem i ustalimy zakres.",
+    "Zadaj pytanie na temat mieszkania, pracy, świadczeniach, kredycie, tłumaczeniu albo urzędzie — odpowiem i ustalimy plan działania.",
   homeTitle: "Masz sprawę mieszkaniową, urzędową albo zawodową?",
   homeText:
     "Opowiedz krótko, czego dotyczy — dopasuję Büroservice do Twojej sytuacji, bez lania wody.",
@@ -555,7 +555,7 @@ export function getServiceDetails(slug: string) {
 
 export const HOME_FEATURED = {
   eyebrow: "Wyróżnione",
-  title: "Sprawy, które działają spokojnie — bez chaosu i zaległości",
+  title: "Biuro, które działa spokojnie — bez chaosu i zaległości",
   text: "Wojciech Zudro prowadzi Büroservice: mieszkanie, praca, świadczenia, kredyty, tłumaczenia i urzędy. Dyskrecja, porządek i terminy, które są dotrzymane.",
 } as const;
 
@@ -563,27 +563,27 @@ export const HOME_LATEST = [
   {
     slug: "mieszkania-i-domy",
     tag: "Mieszkanie",
-    title: "Mieszkania i domy bez zgadywania",
-    text: "Najem, zakup i korespondencja z właścicielem — poukładane, zanim zrobią się problemem.",
+    title: "Mieszkania i domy – konkretne rozwiązania bez zbędnych formalności",
+    text: "Najem, zakup i formalności – zadbamy o każdy szczegół.",
   },
   {
     slug: "praca-i-sprawy-zawodowe",
     tag: "Praca",
-    title: "Praca i sprawy zawodowe na czas",
-    text: "Umowy, zaświadczenia i kontakt z pracodawcą bez gubienia dokumentów.",
+    title: "Praca i sprawy zawodowe – konkretnie i rzetelnie",
+    text: "Umowy, zaświadczenia i kontakt z pracodawcą – sprawnie i bez chaosu.",
   },
   {
     slug: "urzedy-i-formalnosci",
     tag: "Urzędy",
-    title: "Urzędy i formalności pod kontrolą",
-    text: "Pisma i terminy ogarnięte, zamiast odkładania na później.",
+    title: "Sprawy urzędowe – mniej stresu, więcej spokoju",
+    text: "Pisma i formalności – szybka reakcja, skuteczne działanie.",
   },
 ] as const;
 
 export const HOME_STATS = [
   { value: "Dyskrecja", label: "Twoje sprawy zostają między nami" },
   { value: "Porządek", label: "Dokumenty, terminy i pisma w jednym miejscu" },
-  { value: "Terminowość", label: "Urząd, wynajmujący i pracodawca — na czas" },
+  { value: "Terminowość", label: "Urząd, wynajmujący i pracodawca — sprawna komunikacja bez komplikacji" },
 ] as const;
 
 export const HOME_POPULAR = [
@@ -595,27 +595,27 @@ export const HOME_POPULAR = [
   {
     slug: "praca-i-sprawy-zawodowe",
     tag: "Praca",
-    title: "Dokumenty od pracodawcy bez zaległości",
+    title: "Dokumenty związane z pracą – wszystko we właściwym porządku",
   },
   {
     slug: "swiadczenia-socjalne",
     tag: "Świadczenia",
-    title: "Wniosek, który nie wraca z powodu braków",
+    title: "Wnioski przygotowane starannie i bez zbędnych poprawek",
   },
   {
     slug: "kredyty-i-ubezpieczenia",
     tag: "Finanse",
-    title: "Kredyt i polisa w jednym porządku",
+    title: "Kredyt i polisa – jasne warunki, świadome decyzje",
   },
   {
     slug: "tlumaczenia",
     tag: "Tłumaczenia",
-    title: "Dokument gotowy do złożenia",
+    title: "Starannie opracowane dokumenty gotowe do złożenia",
   },
   {
     slug: "urzedy-i-formalnosci",
     tag: "Urzędy",
-    title: "Pismo urzędowe, które nie czeka w szufladzie",
+    title: "Korespondencja urzędowa – bez opóźnień i przełożonych terminów",
   },
 ] as const;
 
@@ -633,7 +633,7 @@ export const HOME_CATEGORIES = [
         slug: "swiadczenia-socjalne",
         tag: "Świadczenia",
         title: "Świadczenia socjalne",
-        text: "Wnioski i załączniki poukładane przed terminem.",
+        text: "Wnioski i załączniki – kompletne i przygotowane na czas.",
       },
       {
         slug: "urzedy-i-formalnosci",
@@ -662,7 +662,7 @@ export const HOME_CATEGORIES = [
         slug: "tlumaczenia",
         tag: "Tłumaczenia",
         title: "Tłumaczenia",
-        text: "Dokument zrozumiały i gotowy do urzędu albo umowy.",
+        text: "Dokumenty – przejrzyste, kompletne i gotowe do wykorzystania.",
       },
     ],
   },
